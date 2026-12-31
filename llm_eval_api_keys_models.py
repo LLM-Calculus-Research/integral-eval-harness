@@ -189,6 +189,7 @@ def write_evaluation_summary(results, summary_path):
 
 if __name__ == "__main__":
     dataset_df = pd.read_json(dataset)
+    dataset_df = dataset_df[dataset_df["id"] >= 16].copy()
     evaluation_results = evaluate_integrals_with_google_ai(
         "gemini-4-hydrogen", dataset_df
     )

@@ -1,0 +1,24 @@
+============================================================
+EVALUATION SUMMARY (INTEGRALBENCH - MISTRAL)
+============================================================
+Model: mistral-small-latest
+Total tasks: 317
+Correct answers: 23
+Incorrect answers: 294
+Accuracy: 7.26%
+Average time: 2.09s
+Total time: 11.06 min
+
+RESULTS BY DIFFICULTY:
+1.0: total=32, correct=10, accuracy=31.25%, average_time=1.75s
+2.0: total=30, correct=8, accuracy=26.67%, average_time=3.29s
+3.0: total=44, correct=2, accuracy=4.55%, average_time=2.06s
+4.0: total=150, correct=2, accuracy=1.33%, average_time=1.83s
+5.0: total=52, correct=0, accuracy=0.00%, average_time=2.33s
+
+ERROR COUNTS:
+incorrect_answer: 294
+
+============================================================
+EVALUATION FINISHED
+============================================================
